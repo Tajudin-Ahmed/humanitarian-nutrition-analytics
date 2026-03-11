@@ -1,0 +1,11 @@
+district,month,avg_lead_time_days,stockout_days,on_time_delivery_rate
+Aweil East,2025-01,14,3,0.89
+Bor South,2025-01,10,4,0.84
+Pibor,2025-01,8,6,0.76
+Rumbek Centre,2025-01,11,4,0.82
+Yambio,2025-01,16,2,0.93
+Aweil East,2025-02,13,3,0.9
+Bor South,2025-02,9,5,0.83
+Pibor,2025-02,7,7,0.74
+Rumbek Centre,2025-02,10,5,0.81
+Yambio,2025-02,15,2,0.94

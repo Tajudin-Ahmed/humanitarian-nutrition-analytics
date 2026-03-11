@@ -1,0 +1,11 @@
+district,month,admissions_u5,screened_u5,recovery_rate
+Aweil East,2025-01,2500,2350,0.82
+Bor South,2025-01,1800,1705,0.79
+Pibor,2025-01,2100,1890,0.74
+Rumbek Centre,2025-01,1950,1820,0.77
+Yambio,2025-01,1600,1540,0.86
+Aweil East,2025-02,2580,2400,0.83
+Bor South,2025-02,1840,1748,0.8
+Pibor,2025-02,2180,1965,0.75
+Rumbek Centre,2025-02,2005,1865,0.78
+Yambio,2025-02,1625,1560,0.87
