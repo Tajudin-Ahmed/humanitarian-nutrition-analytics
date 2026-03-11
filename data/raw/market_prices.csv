@@ -1,0 +1,577 @@
+market,commodity,price,month
+Jigjiga,Sorghum,36.3,2024-01
+Jigjiga,Wheat Flour,48.9,2024-01
+Jigjiga,Cooking Oil,40.7,2024-01
+Kebribeyah,Sorghum,24.4,2024-01
+Kebribeyah,Wheat Flour,31.9,2024-01
+Kebribeyah,Cooking Oil,36.2,2024-01
+Awbare,Sorghum,37.1,2024-01
+Awbare,Wheat Flour,39.3,2024-01
+Awbare,Cooking Oil,47.1,2024-01
+Gode,Sorghum,27.6,2024-01
+Gode,Wheat Flour,43.2,2024-01
+Gode,Cooking Oil,40.6,2024-01
+Shilabo,Sorghum,25.2,2024-01
+Shilabo,Wheat Flour,35.4,2024-01
+Shilabo,Cooking Oil,29.1,2024-01
+Degehabur,Sorghum,33.8,2024-01
+Degehabur,Wheat Flour,40.2,2024-01
+Degehabur,Cooking Oil,32.5,2024-01
+Afdem,Sorghum,48.6,2024-01
+Afdem,Wheat Flour,49.4,2024-01
+Afdem,Cooking Oil,42.7,2024-01
+Aysha,Sorghum,39.9,2024-01
+Aysha,Wheat Flour,35.4,2024-01
+Aysha,Cooking Oil,22.6,2024-01
+Jigjiga,Sorghum,42.3,2024-02
+Jigjiga,Wheat Flour,31.1,2024-02
+Jigjiga,Cooking Oil,28.8,2024-02
+Kebribeyah,Sorghum,38.2,2024-02
+Kebribeyah,Wheat Flour,23.2,2024-02
+Kebribeyah,Cooking Oil,29.1,2024-02
+Awbare,Sorghum,27.5,2024-02
+Awbare,Wheat Flour,32.5,2024-02
+Awbare,Cooking Oil,23.0,2024-02
+Gode,Sorghum,26.5,2024-02
+Gode,Wheat Flour,35.5,2024-02
+Gode,Cooking Oil,33.0,2024-02
+Shilabo,Sorghum,43.6,2024-02
+Shilabo,Wheat Flour,32.4,2024-02
+Shilabo,Cooking Oil,40.8,2024-02
+Degehabur,Sorghum,45.5,2024-02
+Degehabur,Wheat Flour,22.5,2024-02
+Degehabur,Cooking Oil,23.0,2024-02
+Afdem,Sorghum,44.8,2024-02
+Afdem,Wheat Flour,29.6,2024-02
+Afdem,Cooking Oil,27.2,2024-02
+Aysha,Sorghum,33.6,2024-02
+Aysha,Wheat Flour,20.6,2024-02
+Aysha,Cooking Oil,42.6,2024-02
+Jigjiga,Sorghum,43.8,2024-03
+Jigjiga,Wheat Flour,44.9,2024-03
+Jigjiga,Cooking Oil,31.5,2024-03
+Kebribeyah,Sorghum,22.3,2024-03
+Kebribeyah,Wheat Flour,34.9,2024-03
+Kebribeyah,Cooking Oil,27.8,2024-03
+Awbare,Sorghum,20.1,2024-03
+Awbare,Wheat Flour,38.2,2024-03
+Awbare,Cooking Oil,47.4,2024-03
+Gode,Sorghum,31.2,2024-03
+Gode,Wheat Flour,27.2,2024-03
+Gode,Cooking Oil,22.3,2024-03
+Shilabo,Sorghum,23.2,2024-03
+Shilabo,Wheat Flour,43.7,2024-03
+Shilabo,Cooking Oil,44.5,2024-03
+Degehabur,Sorghum,37.8,2024-03
+Degehabur,Wheat Flour,45.7,2024-03
+Degehabur,Cooking Oil,39.9,2024-03
+Afdem,Sorghum,31.6,2024-03
+Afdem,Wheat Flour,43.1,2024-03
+Afdem,Cooking Oil,24.2,2024-03
+Aysha,Sorghum,37.8,2024-03
+Aysha,Wheat Flour,33.4,2024-03
+Aysha,Cooking Oil,24.2,2024-03
+Jigjiga,Sorghum,21.6,2024-04
+Jigjiga,Wheat Flour,22.7,2024-04
+Jigjiga,Cooking Oil,32.9,2024-04
+Kebribeyah,Sorghum,38.4,2024-04
+Kebribeyah,Wheat Flour,22.0,2024-04
+Kebribeyah,Cooking Oil,42.7,2024-04
+Awbare,Sorghum,23.2,2024-04
+Awbare,Wheat Flour,31.3,2024-04
+Awbare,Cooking Oil,33.3,2024-04
+Gode,Sorghum,47.8,2024-04
+Gode,Wheat Flour,39.0,2024-04
+Gode,Cooking Oil,29.4,2024-04
+Shilabo,Sorghum,40.7,2024-04
+Shilabo,Wheat Flour,36.7,2024-04
+Shilabo,Cooking Oil,40.7,2024-04
+Degehabur,Sorghum,34.7,2024-04
+Degehabur,Wheat Flour,27.8,2024-04
+Degehabur,Cooking Oil,46.7,2024-04
+Afdem,Sorghum,46.5,2024-04
+Afdem,Wheat Flour,38.2,2024-04
+Afdem,Cooking Oil,24.3,2024-04
+Aysha,Sorghum,30.9,2024-04
+Aysha,Wheat Flour,27.4,2024-04
+Aysha,Cooking Oil,23.6,2024-04
+Jigjiga,Sorghum,49.2,2024-05
+Jigjiga,Wheat Flour,29.8,2024-05
+Jigjiga,Cooking Oil,20.0,2024-05
+Kebribeyah,Sorghum,31.7,2024-05
+Kebribeyah,Wheat Flour,23.1,2024-05
+Kebribeyah,Cooking Oil,23.4,2024-05
+Awbare,Sorghum,41.2,2024-05
+Awbare,Wheat Flour,36.2,2024-05
+Awbare,Cooking Oil,42.0,2024-05
+Gode,Sorghum,47.9,2024-05
+Gode,Wheat Flour,21.5,2024-05
+Gode,Cooking Oil,38.1,2024-05
+Shilabo,Sorghum,34.0,2024-05
+Shilabo,Wheat Flour,45.4,2024-05
+Shilabo,Cooking Oil,34.3,2024-05
+Degehabur,Sorghum,28.4,2024-05
+Degehabur,Wheat Flour,33.2,2024-05
+Degehabur,Cooking Oil,44.6,2024-05
+Afdem,Sorghum,39.0,2024-05
+Afdem,Wheat Flour,37.5,2024-05
+Afdem,Cooking Oil,22.7,2024-05
+Aysha,Sorghum,23.9,2024-05
+Aysha,Wheat Flour,48.0,2024-05
+Aysha,Cooking Oil,42.6,2024-05
+Jigjiga,Sorghum,38.5,2024-06
+Jigjiga,Wheat Flour,31.8,2024-06
+Jigjiga,Cooking Oil,32.3,2024-06
+Kebribeyah,Sorghum,41.9,2024-06
+Kebribeyah,Wheat Flour,26.5,2024-06
+Kebribeyah,Cooking Oil,29.9,2024-06
+Awbare,Sorghum,29.7,2024-06
+Awbare,Wheat Flour,35.2,2024-06
+Awbare,Cooking Oil,35.7,2024-06
+Gode,Sorghum,25.7,2024-06
+Gode,Wheat Flour,48.2,2024-06
+Gode,Cooking Oil,24.5,2024-06
+Shilabo,Sorghum,38.6,2024-06
+Shilabo,Wheat Flour,32.8,2024-06
+Shilabo,Cooking Oil,35.4,2024-06
+Degehabur,Sorghum,46.8,2024-06
+Degehabur,Wheat Flour,45.8,2024-06
+Degehabur,Cooking Oil,26.1,2024-06
+Afdem,Sorghum,30.8,2024-06
+Afdem,Wheat Flour,41.0,2024-06
+Afdem,Cooking Oil,40.1,2024-06
+Aysha,Sorghum,38.5,2024-06
+Aysha,Wheat Flour,23.2,2024-06
+Aysha,Cooking Oil,38.2,2024-06
+Jigjiga,Sorghum,46.5,2024-07
+Jigjiga,Wheat Flour,34.0,2024-07
+Jigjiga,Cooking Oil,27.4,2024-07
+Kebribeyah,Sorghum,30.9,2024-07
+Kebribeyah,Wheat Flour,47.9,2024-07
+Kebribeyah,Cooking Oil,41.1,2024-07
+Awbare,Sorghum,39.7,2024-07
+Awbare,Wheat Flour,24.4,2024-07
+Awbare,Cooking Oil,30.0,2024-07
+Gode,Sorghum,39.4,2024-07
+Gode,Wheat Flour,49.6,2024-07
+Gode,Cooking Oil,26.8,2024-07
+Shilabo,Sorghum,40.8,2024-07
+Shilabo,Wheat Flour,25.9,2024-07
+Shilabo,Cooking Oil,32.2,2024-07
+Degehabur,Sorghum,35.1,2024-07
+Degehabur,Wheat Flour,22.9,2024-07
+Degehabur,Cooking Oil,33.8,2024-07
+Afdem,Sorghum,23.5,2024-07
+Afdem,Wheat Flour,44.2,2024-07
+Afdem,Cooking Oil,31.1,2024-07
+Aysha,Sorghum,26.4,2024-07
+Aysha,Wheat Flour,39.1,2024-07
+Aysha,Cooking Oil,37.9,2024-07
+Jigjiga,Sorghum,30.0,2024-08
+Jigjiga,Wheat Flour,49.3,2024-08
+Jigjiga,Cooking Oil,38.2,2024-08
+Kebribeyah,Sorghum,47.8,2024-08
+Kebribeyah,Wheat Flour,44.2,2024-08
+Kebribeyah,Cooking Oil,32.7,2024-08
+Awbare,Sorghum,37.0,2024-08
+Awbare,Wheat Flour,38.5,2024-08
+Awbare,Cooking Oil,35.1,2024-08
+Gode,Sorghum,39.7,2024-08
+Gode,Wheat Flour,38.2,2024-08
+Gode,Cooking Oil,36.1,2024-08
+Shilabo,Sorghum,27.1,2024-08
+Shilabo,Wheat Flour,44.1,2024-08
+Shilabo,Cooking Oil,38.2,2024-08
+Degehabur,Sorghum,41.9,2024-08
+Degehabur,Wheat Flour,41.1,2024-08
+Degehabur,Cooking Oil,35.6,2024-08
+Afdem,Sorghum,29.8,2024-08
+Afdem,Wheat Flour,38.8,2024-08
+Afdem,Cooking Oil,23.6,2024-08
+Aysha,Sorghum,37.4,2024-08
+Aysha,Wheat Flour,41.0,2024-08
+Aysha,Cooking Oil,43.1,2024-08
+Jigjiga,Sorghum,29.0,2024-09
+Jigjiga,Wheat Flour,26.6,2024-09
+Jigjiga,Cooking Oil,29.4,2024-09
+Kebribeyah,Sorghum,37.0,2024-09
+Kebribeyah,Wheat Flour,23.6,2024-09
+Kebribeyah,Cooking Oil,24.8,2024-09
+Awbare,Sorghum,22.1,2024-09
+Awbare,Wheat Flour,27.6,2024-09
+Awbare,Cooking Oil,41.7,2024-09
+Gode,Sorghum,49.4,2024-09
+Gode,Wheat Flour,21.0,2024-09
+Gode,Cooking Oil,32.0,2024-09
+Shilabo,Sorghum,45.3,2024-09
+Shilabo,Wheat Flour,24.4,2024-09
+Shilabo,Cooking Oil,47.3,2024-09
+Degehabur,Sorghum,36.5,2024-09
+Degehabur,Wheat Flour,48.6,2024-09
+Degehabur,Cooking Oil,34.8,2024-09
+Afdem,Sorghum,21.0,2024-09
+Afdem,Wheat Flour,20.7,2024-09
+Afdem,Cooking Oil,43.3,2024-09
+Aysha,Sorghum,24.8,2024-09
+Aysha,Wheat Flour,40.1,2024-09
+Aysha,Cooking Oil,34.5,2024-09
+Jigjiga,Sorghum,40.7,2024-10
+Jigjiga,Wheat Flour,49.8,2024-10
+Jigjiga,Cooking Oil,43.7,2024-10
+Kebribeyah,Sorghum,26.0,2024-10
+Kebribeyah,Wheat Flour,27.5,2024-10
+Kebribeyah,Cooking Oil,33.9,2024-10
+Awbare,Sorghum,31.4,2024-10
+Awbare,Wheat Flour,44.4,2024-10
+Awbare,Cooking Oil,44.4,2024-10
+Gode,Sorghum,21.5,2024-10
+Gode,Wheat Flour,33.6,2024-10
+Gode,Cooking Oil,48.9,2024-10
+Shilabo,Sorghum,46.4,2024-10
+Shilabo,Wheat Flour,37.1,2024-10
+Shilabo,Cooking Oil,38.2,2024-10
+Degehabur,Sorghum,29.6,2024-10
+Degehabur,Wheat Flour,40.0,2024-10
+Degehabur,Cooking Oil,20.0,2024-10
+Afdem,Sorghum,20.8,2024-10
+Afdem,Wheat Flour,41.1,2024-10
+Afdem,Cooking Oil,30.6,2024-10
+Aysha,Sorghum,44.5,2024-10
+Aysha,Wheat Flour,47.3,2024-10
+Aysha,Cooking Oil,38.6,2024-10
+Jigjiga,Sorghum,28.5,2024-11
+Jigjiga,Wheat Flour,34.6,2024-11
+Jigjiga,Cooking Oil,44.8,2024-11
+Kebribeyah,Sorghum,49.0,2024-11
+Kebribeyah,Wheat Flour,28.4,2024-11
+Kebribeyah,Cooking Oil,44.1,2024-11
+Awbare,Sorghum,23.1,2024-11
+Awbare,Wheat Flour,41.8,2024-11
+Awbare,Cooking Oil,28.2,2024-11
+Gode,Sorghum,41.4,2024-11
+Gode,Wheat Flour,21.9,2024-11
+Gode,Cooking Oil,21.5,2024-11
+Shilabo,Sorghum,24.6,2024-11
+Shilabo,Wheat Flour,24.5,2024-11
+Shilabo,Cooking Oil,21.6,2024-11
+Degehabur,Sorghum,24.3,2024-11
+Degehabur,Wheat Flour,29.5,2024-11
+Degehabur,Cooking Oil,42.7,2024-11
+Afdem,Sorghum,26.3,2024-11
+Afdem,Wheat Flour,20.9,2024-11
+Afdem,Cooking Oil,25.4,2024-11
+Aysha,Sorghum,40.6,2024-11
+Aysha,Wheat Flour,21.3,2024-11
+Aysha,Cooking Oil,43.5,2024-11
+Jigjiga,Sorghum,22.8,2024-12
+Jigjiga,Wheat Flour,33.2,2024-12
+Jigjiga,Cooking Oil,47.1,2024-12
+Kebribeyah,Sorghum,44.9,2024-12
+Kebribeyah,Wheat Flour,33.4,2024-12
+Kebribeyah,Cooking Oil,38.5,2024-12
+Awbare,Sorghum,21.6,2024-12
+Awbare,Wheat Flour,30.4,2024-12
+Awbare,Cooking Oil,31.1,2024-12
+Gode,Sorghum,23.8,2024-12
+Gode,Wheat Flour,34.4,2024-12
+Gode,Cooking Oil,25.6,2024-12
+Shilabo,Sorghum,38.5,2024-12
+Shilabo,Wheat Flour,27.6,2024-12
+Shilabo,Cooking Oil,48.8,2024-12
+Degehabur,Sorghum,34.8,2024-12
+Degehabur,Wheat Flour,34.4,2024-12
+Degehabur,Cooking Oil,43.1,2024-12
+Afdem,Sorghum,29.4,2024-12
+Afdem,Wheat Flour,47.8,2024-12
+Afdem,Cooking Oil,28.5,2024-12
+Aysha,Sorghum,24.1,2024-12
+Aysha,Wheat Flour,31.5,2024-12
+Aysha,Cooking Oil,25.9,2024-12
+Jigjiga,Sorghum,44.7,2025-01
+Jigjiga,Wheat Flour,27.4,2025-01
+Jigjiga,Cooking Oil,47.0,2025-01
+Kebribeyah,Sorghum,39.0,2025-01
+Kebribeyah,Wheat Flour,36.3,2025-01
+Kebribeyah,Cooking Oil,29.2,2025-01
+Awbare,Sorghum,41.9,2025-01
+Awbare,Wheat Flour,32.4,2025-01
+Awbare,Cooking Oil,22.0,2025-01
+Gode,Sorghum,47.6,2025-01
+Gode,Wheat Flour,26.2,2025-01
+Gode,Cooking Oil,28.7,2025-01
+Shilabo,Sorghum,26.0,2025-01
+Shilabo,Wheat Flour,21.6,2025-01
+Shilabo,Cooking Oil,24.1,2025-01
+Degehabur,Sorghum,22.7,2025-01
+Degehabur,Wheat Flour,21.2,2025-01
+Degehabur,Cooking Oil,32.7,2025-01
+Afdem,Sorghum,21.5,2025-01
+Afdem,Wheat Flour,39.9,2025-01
+Afdem,Cooking Oil,43.7,2025-01
+Aysha,Sorghum,39.8,2025-01
+Aysha,Wheat Flour,42.2,2025-01
+Aysha,Cooking Oil,44.1,2025-01
+Jigjiga,Sorghum,21.2,2025-02
+Jigjiga,Wheat Flour,31.0,2025-02
+Jigjiga,Cooking Oil,42.3,2025-02
+Kebribeyah,Sorghum,27.3,2025-02
+Kebribeyah,Wheat Flour,49.9,2025-02
+Kebribeyah,Cooking Oil,47.8,2025-02
+Awbare,Sorghum,23.6,2025-02
+Awbare,Wheat Flour,34.6,2025-02
+Awbare,Cooking Oil,34.5,2025-02
+Gode,Sorghum,46.5,2025-02
+Gode,Wheat Flour,49.4,2025-02
+Gode,Cooking Oil,26.1,2025-02
+Shilabo,Sorghum,41.5,2025-02
+Shilabo,Wheat Flour,39.5,2025-02
+Shilabo,Cooking Oil,48.1,2025-02
+Degehabur,Sorghum,41.3,2025-02
+Degehabur,Wheat Flour,21.3,2025-02
+Degehabur,Cooking Oil,42.7,2025-02
+Afdem,Sorghum,45.0,2025-02
+Afdem,Wheat Flour,47.5,2025-02
+Afdem,Cooking Oil,23.3,2025-02
+Aysha,Sorghum,41.6,2025-02
+Aysha,Wheat Flour,24.6,2025-02
+Aysha,Cooking Oil,49.3,2025-02
+Jigjiga,Sorghum,38.8,2025-03
+Jigjiga,Wheat Flour,35.9,2025-03
+Jigjiga,Cooking Oil,22.8,2025-03
+Kebribeyah,Sorghum,31.5,2025-03
+Kebribeyah,Wheat Flour,20.5,2025-03
+Kebribeyah,Cooking Oil,33.0,2025-03
+Awbare,Sorghum,25.7,2025-03
+Awbare,Wheat Flour,24.9,2025-03
+Awbare,Cooking Oil,26.6,2025-03
+Gode,Sorghum,35.8,2025-03
+Gode,Wheat Flour,31.3,2025-03
+Gode,Cooking Oil,49.7,2025-03
+Shilabo,Sorghum,40.0,2025-03
+Shilabo,Wheat Flour,23.4,2025-03
+Shilabo,Cooking Oil,22.5,2025-03
+Degehabur,Sorghum,44.2,2025-03
+Degehabur,Wheat Flour,20.8,2025-03
+Degehabur,Cooking Oil,44.1,2025-03
+Afdem,Sorghum,47.9,2025-03
+Afdem,Wheat Flour,24.6,2025-03
+Afdem,Cooking Oil,46.1,2025-03
+Aysha,Sorghum,47.6,2025-03
+Aysha,Wheat Flour,36.7,2025-03
+Aysha,Cooking Oil,46.6,2025-03
+Jigjiga,Sorghum,49.9,2025-04
+Jigjiga,Wheat Flour,40.4,2025-04
+Jigjiga,Cooking Oil,47.3,2025-04
+Kebribeyah,Sorghum,43.1,2025-04
+Kebribeyah,Wheat Flour,24.2,2025-04
+Kebribeyah,Cooking Oil,45.2,2025-04
+Awbare,Sorghum,43.8,2025-04
+Awbare,Wheat Flour,33.5,2025-04
+Awbare,Cooking Oil,46.5,2025-04
+Gode,Sorghum,27.2,2025-04
+Gode,Wheat Flour,30.7,2025-04
+Gode,Cooking Oil,29.3,2025-04
+Shilabo,Sorghum,39.8,2025-04
+Shilabo,Wheat Flour,47.1,2025-04
+Shilabo,Cooking Oil,38.2,2025-04
+Degehabur,Sorghum,40.4,2025-04
+Degehabur,Wheat Flour,30.5,2025-04
+Degehabur,Cooking Oil,47.3,2025-04
+Afdem,Sorghum,33.5,2025-04
+Afdem,Wheat Flour,25.5,2025-04
+Afdem,Cooking Oil,31.7,2025-04
+Aysha,Sorghum,37.8,2025-04
+Aysha,Wheat Flour,37.0,2025-04
+Aysha,Cooking Oil,31.8,2025-04
+Jigjiga,Sorghum,29.2,2025-05
+Jigjiga,Wheat Flour,20.5,2025-05
+Jigjiga,Cooking Oil,24.7,2025-05
+Kebribeyah,Sorghum,35.1,2025-05
+Kebribeyah,Wheat Flour,27.9,2025-05
+Kebribeyah,Cooking Oil,38.7,2025-05
+Awbare,Sorghum,21.7,2025-05
+Awbare,Wheat Flour,22.1,2025-05
+Awbare,Cooking Oil,39.0,2025-05
+Gode,Sorghum,38.7,2025-05
+Gode,Wheat Flour,27.8,2025-05
+Gode,Cooking Oil,20.3,2025-05
+Shilabo,Sorghum,21.3,2025-05
+Shilabo,Wheat Flour,39.3,2025-05
+Shilabo,Cooking Oil,39.6,2025-05
+Degehabur,Sorghum,38.7,2025-05
+Degehabur,Wheat Flour,31.0,2025-05
+Degehabur,Cooking Oil,34.4,2025-05
+Afdem,Sorghum,35.6,2025-05
+Afdem,Wheat Flour,31.3,2025-05
+Afdem,Cooking Oil,27.2,2025-05
+Aysha,Sorghum,30.2,2025-05
+Aysha,Wheat Flour,37.3,2025-05
+Aysha,Cooking Oil,39.2,2025-05
+Jigjiga,Sorghum,48.2,2025-06
+Jigjiga,Wheat Flour,45.0,2025-06
+Jigjiga,Cooking Oil,20.7,2025-06
+Kebribeyah,Sorghum,45.5,2025-06
+Kebribeyah,Wheat Flour,34.4,2025-06
+Kebribeyah,Cooking Oil,26.6,2025-06
+Awbare,Sorghum,47.6,2025-06
+Awbare,Wheat Flour,25.5,2025-06
+Awbare,Cooking Oil,31.5,2025-06
+Gode,Sorghum,49.6,2025-06
+Gode,Wheat Flour,44.6,2025-06
+Gode,Cooking Oil,48.4,2025-06
+Shilabo,Sorghum,28.9,2025-06
+Shilabo,Wheat Flour,40.1,2025-06
+Shilabo,Cooking Oil,45.8,2025-06
+Degehabur,Sorghum,40.8,2025-06
+Degehabur,Wheat Flour,37.3,2025-06
+Degehabur,Cooking Oil,31.7,2025-06
+Afdem,Sorghum,38.5,2025-06
+Afdem,Wheat Flour,41.1,2025-06
+Afdem,Cooking Oil,27.1,2025-06
+Aysha,Sorghum,36.7,2025-06
+Aysha,Wheat Flour,36.4,2025-06
+Aysha,Cooking Oil,41.7,2025-06
+Jigjiga,Sorghum,42.2,2025-07
+Jigjiga,Wheat Flour,20.8,2025-07
+Jigjiga,Cooking Oil,20.0,2025-07
+Kebribeyah,Sorghum,47.7,2025-07
+Kebribeyah,Wheat Flour,49.5,2025-07
+Kebribeyah,Cooking Oil,41.0,2025-07
+Awbare,Sorghum,47.1,2025-07
+Awbare,Wheat Flour,47.7,2025-07
+Awbare,Cooking Oil,40.4,2025-07
+Gode,Sorghum,40.4,2025-07
+Gode,Wheat Flour,29.1,2025-07
+Gode,Cooking Oil,29.2,2025-07
+Shilabo,Sorghum,45.5,2025-07
+Shilabo,Wheat Flour,34.7,2025-07
+Shilabo,Cooking Oil,24.2,2025-07
+Degehabur,Sorghum,33.4,2025-07
+Degehabur,Wheat Flour,21.7,2025-07
+Degehabur,Cooking Oil,23.1,2025-07
+Afdem,Sorghum,41.8,2025-07
+Afdem,Wheat Flour,40.7,2025-07
+Afdem,Cooking Oil,45.7,2025-07
+Aysha,Sorghum,34.0,2025-07
+Aysha,Wheat Flour,49.2,2025-07
+Aysha,Cooking Oil,40.4,2025-07
+Jigjiga,Sorghum,25.1,2025-08
+Jigjiga,Wheat Flour,41.7,2025-08
+Jigjiga,Cooking Oil,33.6,2025-08
+Kebribeyah,Sorghum,29.8,2025-08
+Kebribeyah,Wheat Flour,38.4,2025-08
+Kebribeyah,Cooking Oil,24.0,2025-08
+Awbare,Sorghum,43.3,2025-08
+Awbare,Wheat Flour,42.4,2025-08
+Awbare,Cooking Oil,38.8,2025-08
+Gode,Sorghum,48.1,2025-08
+Gode,Wheat Flour,35.9,2025-08
+Gode,Cooking Oil,37.2,2025-08
+Shilabo,Sorghum,20.8,2025-08
+Shilabo,Wheat Flour,49.5,2025-08
+Shilabo,Cooking Oil,25.3,2025-08
+Degehabur,Sorghum,40.7,2025-08
+Degehabur,Wheat Flour,23.2,2025-08
+Degehabur,Cooking Oil,21.6,2025-08
+Afdem,Sorghum,39.2,2025-08
+Afdem,Wheat Flour,23.9,2025-08
+Afdem,Cooking Oil,42.9,2025-08
+Aysha,Sorghum,21.6,2025-08
+Aysha,Wheat Flour,24.5,2025-08
+Aysha,Cooking Oil,42.6,2025-08
+Jigjiga,Sorghum,37.9,2025-09
+Jigjiga,Wheat Flour,25.2,2025-09
+Jigjiga,Cooking Oil,30.2,2025-09
+Kebribeyah,Sorghum,45.0,2025-09
+Kebribeyah,Wheat Flour,29.8,2025-09
+Kebribeyah,Cooking Oil,30.7,2025-09
+Awbare,Sorghum,49.1,2025-09
+Awbare,Wheat Flour,24.7,2025-09
+Awbare,Cooking Oil,26.4,2025-09
+Gode,Sorghum,21.7,2025-09
+Gode,Wheat Flour,21.7,2025-09
+Gode,Cooking Oil,42.9,2025-09
+Shilabo,Sorghum,32.8,2025-09
+Shilabo,Wheat Flour,47.8,2025-09
+Shilabo,Cooking Oil,39.7,2025-09
+Degehabur,Sorghum,26.3,2025-09
+Degehabur,Wheat Flour,41.1,2025-09
+Degehabur,Cooking Oil,43.9,2025-09
+Afdem,Sorghum,24.8,2025-09
+Afdem,Wheat Flour,23.1,2025-09
+Afdem,Cooking Oil,31.6,2025-09
+Aysha,Sorghum,33.1,2025-09
+Aysha,Wheat Flour,36.0,2025-09
+Aysha,Cooking Oil,38.3,2025-09
+Jigjiga,Sorghum,23.5,2025-10
+Jigjiga,Wheat Flour,24.9,2025-10
+Jigjiga,Cooking Oil,28.6,2025-10
+Kebribeyah,Sorghum,24.8,2025-10
+Kebribeyah,Wheat Flour,45.6,2025-10
+Kebribeyah,Cooking Oil,26.4,2025-10
+Awbare,Sorghum,30.9,2025-10
+Awbare,Wheat Flour,46.7,2025-10
+Awbare,Cooking Oil,30.4,2025-10
+Gode,Sorghum,25.3,2025-10
+Gode,Wheat Flour,38.7,2025-10
+Gode,Cooking Oil,31.0,2025-10
+Shilabo,Sorghum,31.9,2025-10
+Shilabo,Wheat Flour,30.5,2025-10
+Shilabo,Cooking Oil,24.8,2025-10
+Degehabur,Sorghum,37.4,2025-10
+Degehabur,Wheat Flour,25.1,2025-10
+Degehabur,Cooking Oil,48.1,2025-10
+Afdem,Sorghum,29.8,2025-10
+Afdem,Wheat Flour,37.9,2025-10
+Afdem,Cooking Oil,37.5,2025-10
+Aysha,Sorghum,42.0,2025-10
+Aysha,Wheat Flour,29.1,2025-10
+Aysha,Cooking Oil,28.9,2025-10
+Jigjiga,Sorghum,42.5,2025-11
+Jigjiga,Wheat Flour,35.0,2025-11
+Jigjiga,Cooking Oil,47.6,2025-11
+Kebribeyah,Sorghum,42.8,2025-11
+Kebribeyah,Wheat Flour,32.8,2025-11
+Kebribeyah,Cooking Oil,25.9,2025-11
+Awbare,Sorghum,33.6,2025-11
+Awbare,Wheat Flour,36.7,2025-11
+Awbare,Cooking Oil,41.3,2025-11
+Gode,Sorghum,44.7,2025-11
+Gode,Wheat Flour,30.5,2025-11
+Gode,Cooking Oil,32.5,2025-11
+Shilabo,Sorghum,28.8,2025-11
+Shilabo,Wheat Flour,35.2,2025-11
+Shilabo,Cooking Oil,36.3,2025-11
+Degehabur,Sorghum,47.3,2025-11
+Degehabur,Wheat Flour,49.9,2025-11
+Degehabur,Cooking Oil,33.1,2025-11
+Afdem,Sorghum,37.5,2025-11
+Afdem,Wheat Flour,47.0,2025-11
+Afdem,Cooking Oil,29.7,2025-11
+Aysha,Sorghum,34.9,2025-11
+Aysha,Wheat Flour,41.7,2025-11
+Aysha,Cooking Oil,29.6,2025-11
+Jigjiga,Sorghum,36.8,2025-12
+Jigjiga,Wheat Flour,45.8,2025-12
+Jigjiga,Cooking Oil,48.2,2025-12
+Kebribeyah,Sorghum,21.6,2025-12
+Kebribeyah,Wheat Flour,33.9,2025-12
+Kebribeyah,Cooking Oil,41.9,2025-12
+Awbare,Sorghum,37.4,2025-12
+Awbare,Wheat Flour,47.7,2025-12
+Awbare,Cooking Oil,45.9,2025-12
+Gode,Sorghum,22.0,2025-12
+Gode,Wheat Flour,31.2,2025-12
+Gode,Cooking Oil,39.2,2025-12
+Shilabo,Sorghum,29.4,2025-12
+Shilabo,Wheat Flour,24.1,2025-12
+Shilabo,Cooking Oil,49.9,2025-12
+Degehabur,Sorghum,29.9,2025-12
+Degehabur,Wheat Flour,35.1,2025-12
+Degehabur,Cooking Oil,20.1,2025-12
+Afdem,Sorghum,46.2,2025-12
+Afdem,Wheat Flour,32.7,2025-12
+Afdem,Cooking Oil,31.3,2025-12
+Aysha,Sorghum,38.3,2025-12
+Aysha,Wheat Flour,38.5,2025-12
+Aysha,Cooking Oil,21.4,2025-12
